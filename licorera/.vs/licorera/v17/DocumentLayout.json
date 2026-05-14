@@ -1,0 +1,405 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{943B8A5B-C08B-454A-ACBC-7D20FFCC1BBD}|asp_presentacion\\asp_presentacion.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\asp_presentacion\\pages\\ventanas\\productos.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{943B8A5B-C08B-454A-ACBC-7D20FFCC1BBD}|asp_presentacion\\asp_presentacion.csproj|solutionrelative:asp_presentacion\\pages\\ventanas\\productos.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B8A5B-C08B-454A-ACBC-7D20FFCC1BBD}|asp_presentacion\\asp_presentacion.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\asp_presentacion\\pages\\ventanas\\productos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B8A5B-C08B-454A-ACBC-7D20FFCC1BBD}|asp_presentacion\\asp_presentacion.csproj|solutionrelative:asp_presentacion\\pages\\ventanas\\productos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A98922A-36ED-464D-832D-BE4CD68EF3AE}|lib_presentaciones\\lib_presentaciones.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\lib_presentaciones\\comunicaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A98922A-36ED-464D-832D-BE4CD68EF3AE}|lib_presentaciones\\lib_presentaciones.csproj|solutionrelative:lib_presentaciones\\comunicaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B8A5B-C08B-454A-ACBC-7D20FFCC1BBD}|asp_presentacion\\asp_presentacion.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\asp_presentacion\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B8A5B-C08B-454A-ACBC-7D20FFCC1BBD}|asp_presentacion\\asp_presentacion.csproj|solutionrelative:asp_presentacion\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83BFBD36-9142-4E27-8052-51A28DAC9D9D}|asp_servicios\\asp_servicios.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\asp_servicios\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83BFBD36-9142-4E27-8052-51A28DAC9D9D}|asp_servicios\\asp_servicios.csproj|solutionrelative:asp_servicios\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B8A5B-C08B-454A-ACBC-7D20FFCC1BBD}|asp_presentacion\\asp_presentacion.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\asp_presentacion\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{943B8A5B-C08B-454A-ACBC-7D20FFCC1BBD}|asp_presentacion\\asp_presentacion.csproj|solutionrelative:asp_presentacion\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9573D182-2146-444A-B88A-5CEB8174F19D}|lib_repositorios\\lib_repositorios.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\lib_repositorios\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{9573D182-2146-444A-B88A-5CEB8174F19D}|lib_repositorios\\lib_repositorios.csproj|solutionrelative:lib_repositorios\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B6C03CE-833A-4A7B-9629-521D75D4379D}|lib_aplicaciones\\lib_aplicaciones.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\lib_aplicaciones\\implementaciones\\productosaplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B6C03CE-833A-4A7B-9629-521D75D4379D}|lib_aplicaciones\\lib_aplicaciones.csproj|solutionrelative:lib_aplicaciones\\implementaciones\\productosaplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{385EAD62-9100-4DEA-B772-681B157A1319}|lib_dominio\\lib_dominio.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\lib_dominio\\entidades\\productos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{385EAD62-9100-4DEA-B772-681B157A1319}|lib_dominio\\lib_dominio.csproj|solutionrelative:lib_dominio\\entidades\\productos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A98922A-36ED-464D-832D-BE4CD68EF3AE}|lib_presentaciones\\lib_presentaciones.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\lib_presentaciones\\interfaces\\idistribuidorespresentacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A98922A-36ED-464D-832D-BE4CD68EF3AE}|lib_presentaciones\\lib_presentaciones.csproj|solutionrelative:lib_presentaciones\\interfaces\\idistribuidorespresentacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B6C03CE-833A-4A7B-9629-521D75D4379D}|lib_aplicaciones\\lib_aplicaciones.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\lib_aplicaciones\\interfaces\\idistribuidoresaplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B6C03CE-833A-4A7B-9629-521D75D4379D}|lib_aplicaciones\\lib_aplicaciones.csproj|solutionrelative:lib_aplicaciones\\interfaces\\idistribuidoresaplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9573D182-2146-444A-B88A-5CEB8174F19D}|lib_repositorios\\lib_repositorios.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\lib_repositorios\\interfaces\\iconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9573D182-2146-444A-B88A-5CEB8174F19D}|lib_repositorios\\lib_repositorios.csproj|solutionrelative:lib_repositorios\\interfaces\\iconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2743AB18-C9F8-41D9-8F6E-7F118BE44E00}|mst_presentacion\\mst_presentacion.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\mst_presentacion\\nucleo\\entidadesnucleo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2743AB18-C9F8-41D9-8F6E-7F118BE44E00}|mst_presentacion\\mst_presentacion.csproj|solutionrelative:mst_presentacion\\nucleo\\entidadesnucleo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2743AB18-C9F8-41D9-8F6E-7F118BE44E00}|mst_presentacion\\mst_presentacion.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\mst_presentacion\\repositorios\\distribuidoresprueba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2743AB18-C9F8-41D9-8F6E-7F118BE44E00}|mst_presentacion\\mst_presentacion.csproj|solutionrelative:mst_presentacion\\repositorios\\distribuidoresprueba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A98922A-36ED-464D-832D-BE4CD68EF3AE}|lib_presentaciones\\lib_presentaciones.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\lib_presentaciones\\implementaciones\\distribuidorespresentacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A98922A-36ED-464D-832D-BE4CD68EF3AE}|lib_presentaciones\\lib_presentaciones.csproj|solutionrelative:lib_presentaciones\\implementaciones\\distribuidorespresentacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83BFBD36-9142-4E27-8052-51A28DAC9D9D}|asp_servicios\\asp_servicios.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\asp_servicios\\controllers\\distribuidorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83BFBD36-9142-4E27-8052-51A28DAC9D9D}|asp_servicios\\asp_servicios.csproj|solutionrelative:asp_servicios\\controllers\\distribuidorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B6C03CE-833A-4A7B-9629-521D75D4379D}|lib_aplicaciones\\lib_aplicaciones.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\lib_aplicaciones\\implementaciones\\distribuidoresaplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B6C03CE-833A-4A7B-9629-521D75D4379D}|lib_aplicaciones\\lib_aplicaciones.csproj|solutionrelative:lib_aplicaciones\\implementaciones\\distribuidoresaplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B8A5B-C08B-454A-ACBC-7D20FFCC1BBD}|asp_presentacion\\asp_presentacion.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\asp_presentacion\\pages\\ventanas\\distribuidores.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B8A5B-C08B-454A-ACBC-7D20FFCC1BBD}|asp_presentacion\\asp_presentacion.csproj|solutionrelative:asp_presentacion\\pages\\ventanas\\distribuidores.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{385EAD62-9100-4DEA-B772-681B157A1319}|lib_dominio\\lib_dominio.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\lib_dominio\\entidades\\distribuidores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{385EAD62-9100-4DEA-B772-681B157A1319}|lib_dominio\\lib_dominio.csproj|solutionrelative:lib_dominio\\entidades\\distribuidores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9573D182-2146-444A-B88A-5CEB8174F19D}|lib_repositorios\\lib_repositorios.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\lib_repositorios\\implementaciones\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9573D182-2146-444A-B88A-5CEB8174F19D}|lib_repositorios\\lib_repositorios.csproj|solutionrelative:lib_repositorios\\implementaciones\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83BFBD36-9142-4E27-8052-51A28DAC9D9D}|asp_servicios\\asp_servicios.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\asp_servicios\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83BFBD36-9142-4E27-8052-51A28DAC9D9D}|asp_servicios\\asp_servicios.csproj|solutionrelative:asp_servicios\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B8A5B-C08B-454A-ACBC-7D20FFCC1BBD}|asp_presentacion\\asp_presentacion.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\asp_presentacion\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{943B8A5B-C08B-454A-ACBC-7D20FFCC1BBD}|asp_presentacion\\asp_presentacion.csproj|solutionrelative:asp_presentacion\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F23BCD16-D939-4CE0-93F9-ADBD6CE51C25}|Solution Items{F23BCD16-D939-4CE0-93F9-ADBD6CE51C25}|C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F23BCD16-D939-4CE0-93F9-ADBD6CE51C25}|Solution Items{F23BCD16-D939-4CE0-93F9-ADBD6CE51C25}|solutionrelative:secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{385EAD62-9100-4DEA-B772-681B157A1319}|lib_dominio\\lib_dominio.csproj|c:\\users\\user\\desktop\\licorera-original\\licorera\\lib_dominio\\nucleo\\datosgenerales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{385EAD62-9100-4DEA-B772-681B157A1319}|lib_dominio\\lib_dominio.csproj|solutionrelative:lib_dominio\\nucleo\\datosgenerales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductosAplicacion.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_aplicaciones\\Implementaciones\\ProductosAplicacion.cs",
+              "RelativeDocumentMoniker": "lib_aplicaciones\\Implementaciones\\ProductosAplicacion.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_aplicaciones\\Implementaciones\\ProductosAplicacion.cs",
+              "RelativeToolTip": "lib_aplicaciones\\Implementaciones\\ProductosAplicacion.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAmwD8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:53:01.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Productos.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_dominio\\Entidades\\Productos.cs",
+              "RelativeDocumentMoniker": "lib_dominio\\Entidades\\Productos.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_dominio\\Entidades\\Productos.cs",
+              "RelativeToolTip": "lib_dominio\\Entidades\\Productos.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA2wA4AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:52:29.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IDistribuidoresPresentacion.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_presentaciones\\Interfaces\\IDistribuidoresPresentacion.cs",
+              "RelativeDocumentMoniker": "lib_presentaciones\\Interfaces\\IDistribuidoresPresentacion.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_presentaciones\\Interfaces\\IDistribuidoresPresentacion.cs",
+              "RelativeToolTip": "lib_presentaciones\\Interfaces\\IDistribuidoresPresentacion.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:52:25.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Productos.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_presentacion\\Pages\\Ventanas\\Productos.cshtml.cs",
+              "RelativeDocumentMoniker": "asp_presentacion\\Pages\\Ventanas\\Productos.cshtml.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_presentacion\\Pages\\Ventanas\\Productos.cshtml.cs",
+              "RelativeToolTip": "asp_presentacion\\Pages\\Ventanas\\Productos.cshtml.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwIwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:29:04.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Productos.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_presentacion\\Pages\\Ventanas\\Productos.cshtml",
+              "RelativeDocumentMoniker": "asp_presentacion\\Pages\\Ventanas\\Productos.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_presentacion\\Pages\\Ventanas\\Productos.cshtml",
+              "RelativeToolTip": "asp_presentacion\\Pages\\Ventanas\\Productos.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-31T03:28:57.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Comunicaciones.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_presentaciones\\Comunicaciones.cs",
+              "RelativeDocumentMoniker": "lib_presentaciones\\Comunicaciones.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_presentaciones\\Comunicaciones.cs",
+              "RelativeToolTip": "lib_presentaciones\\Comunicaciones.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAqwEcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T15:52:06.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_presentacion\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "asp_presentacion\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_presentacion\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "asp_presentacion\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwCcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-31T04:02:12.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "script.sql",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_repositorios\\script.sql",
+              "RelativeDocumentMoniker": "lib_repositorios\\script.sql",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_repositorios\\script.sql",
+              "RelativeToolTip": "lib_repositorios\\script.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-05-31T04:02:01.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_presentacion\\Startup.cs",
+              "RelativeDocumentMoniker": "asp_presentacion\\Startup.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_presentacion\\Startup.cs",
+              "RelativeToolTip": "asp_presentacion\\Startup.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwBEAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T04:02:05.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_servicios\\Startup.cs",
+              "RelativeDocumentMoniker": "asp_servicios\\Startup.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_servicios\\Startup.cs",
+              "RelativeToolTip": "asp_servicios\\Startup.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwBwAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T04:02:09.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IDistribuidoresAplicacion.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_aplicaciones\\Interfaces\\IDistribuidoresAplicacion.cs",
+              "RelativeDocumentMoniker": "lib_aplicaciones\\Interfaces\\IDistribuidoresAplicacion.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_aplicaciones\\Interfaces\\IDistribuidoresAplicacion.cs",
+              "RelativeToolTip": "lib_aplicaciones\\Interfaces\\IDistribuidoresAplicacion.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:52:01.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IConexion.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_repositorios\\Interfaces\\IConexion.cs",
+              "RelativeDocumentMoniker": "lib_repositorios\\Interfaces\\IConexion.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_repositorios\\Interfaces\\IConexion.cs",
+              "RelativeToolTip": "lib_repositorios\\Interfaces\\IConexion.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:51:58.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EntidadesNucleo.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\mst_presentacion\\Nucleo\\EntidadesNucleo.cs",
+              "RelativeDocumentMoniker": "mst_presentacion\\Nucleo\\EntidadesNucleo.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\mst_presentacion\\Nucleo\\EntidadesNucleo.cs",
+              "RelativeToolTip": "mst_presentacion\\Nucleo\\EntidadesNucleo.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwBgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:51:56.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DistribuidoresPrueba.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\mst_presentacion\\Repositorios\\DistribuidoresPrueba.cs",
+              "RelativeDocumentMoniker": "mst_presentacion\\Repositorios\\DistribuidoresPrueba.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\mst_presentacion\\Repositorios\\DistribuidoresPrueba.cs",
+              "RelativeToolTip": "mst_presentacion\\Repositorios\\DistribuidoresPrueba.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAmwDsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:51:50.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DistribuidoresPresentacion.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_presentaciones\\Implementaciones\\DistribuidoresPresentacion.cs",
+              "RelativeDocumentMoniker": "lib_presentaciones\\Implementaciones\\DistribuidoresPresentacion.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_presentaciones\\Implementaciones\\DistribuidoresPresentacion.cs",
+              "RelativeToolTip": "lib_presentaciones\\Implementaciones\\DistribuidoresPresentacion.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAA8wG8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:51:17.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DistribuidoresController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_servicios\\Controllers\\DistribuidoresController.cs",
+              "RelativeDocumentMoniker": "asp_servicios\\Controllers\\DistribuidoresController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_servicios\\Controllers\\DistribuidoresController.cs",
+              "RelativeToolTip": "asp_servicios\\Controllers\\DistribuidoresController.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAqwKIAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:42:07.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DistribuidoresAplicacion.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_aplicaciones\\Implementaciones\\DistribuidoresAplicacion.cs",
+              "RelativeDocumentMoniker": "lib_aplicaciones\\Implementaciones\\DistribuidoresAplicacion.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_aplicaciones\\Implementaciones\\DistribuidoresAplicacion.cs",
+              "RelativeToolTip": "lib_aplicaciones\\Implementaciones\\DistribuidoresAplicacion.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAmwEkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:50:46.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Distribuidores.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_presentacion\\Pages\\Ventanas\\Distribuidores.cshtml",
+              "RelativeDocumentMoniker": "asp_presentacion\\Pages\\Ventanas\\Distribuidores.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_presentacion\\Pages\\Ventanas\\Distribuidores.cshtml",
+              "RelativeToolTip": "asp_presentacion\\Pages\\Ventanas\\Distribuidores.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAqwDsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-31T03:50:42.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Distribuidores.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_dominio\\Entidades\\Distribuidores.cs",
+              "RelativeDocumentMoniker": "lib_dominio\\Entidades\\Distribuidores.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_dominio\\Entidades\\Distribuidores.cs",
+              "RelativeToolTip": "lib_dominio\\Entidades\\Distribuidores.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:50:39.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_repositorios\\Implementaciones\\Conexion.cs",
+              "RelativeDocumentMoniker": "lib_repositorios\\Implementaciones\\Conexion.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_repositorios\\Implementaciones\\Conexion.cs",
+              "RelativeToolTip": "lib_repositorios\\Implementaciones\\Conexion.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T03:50:04.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DatosGenerales.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_dominio\\Nucleo\\DatosGenerales.cs",
+              "RelativeDocumentMoniker": "lib_dominio\\Nucleo\\DatosGenerales.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\lib_dominio\\Nucleo\\DatosGenerales.cs",
+              "RelativeToolTip": "lib_dominio\\Nucleo\\DatosGenerales.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T15:53:57.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\secrets.json",
+              "RelativeDocumentMoniker": "secrets.json",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\secrets.json",
+              "RelativeToolTip": "secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-29T15:53:45.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_presentacion\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "asp_presentacion\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_presentacion\\Properties\\launchSettings.json",
+              "RelativeToolTip": "asp_presentacion\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-29T15:52:26.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TokenController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_servicios\\Controllers\\TokenController.cs",
+              "RelativeDocumentMoniker": "asp_servicios\\Controllers\\TokenController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\licorera-original\\licorera\\asp_servicios\\Controllers\\TokenController.cs",
+              "RelativeToolTip": "asp_servicios\\Controllers\\TokenController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T00:31:47.382Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
